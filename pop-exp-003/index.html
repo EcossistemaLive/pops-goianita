@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POP-EXP-003 — Compras e Cotação Digital | Casa Goianita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="bg-texture"></div>
+<div class="pop-statusbar">
+  <span><span class="pop-code">POP-EXP-003</span> &nbsp;·&nbsp; Versão 1.0 &nbsp;·&nbsp; Vigência: 01/02/2026</span>
+  <span class="status-badge status-vigente"><i class="fa-solid fa-circle-check" style="font-size:0.6rem"></i> VIGENTE</span>
+</div>
+<div class="page-wrapper">
+  <header>
+    <div class="header-top">
+      <div class="header-logos">
+        <img src="../../apresentacao_live/assets/goianita_logo.png" alt="Goianita" onerror="this.style.display='none'">
+        <div class="logo-divider"></div>
+        <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live">
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <a href="../" class="header-nav-back"><i class="fa-solid fa-arrow-left"></i> Todos os POPs</a>
+        <div class="area-badge-large area-exp"><i class="fa-solid fa-boxes-stacked"></i> Expedição e Estoque</div>
+      </div>
+    </div>
+    <p class="pop-number">PROCEDIMENTO OPERACIONAL PADRÃO &nbsp;·&nbsp; POP-EXP-003</p>
+    <h1 class="pop-title">Compras e Cotação Digital</h1>
+    <p class="pop-subtitle">Processo de reposição baseado em ponto de pedido e cotação por WhatsApp — Eliminando compras intuitivas</p>
+  </header>
+
+  <div class="ficha-grid">
+    <div class="ficha-cell"><p class="ficha-label">Código</p><p class="ficha-value">POP-EXP-003</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Versão</p><p class="ficha-value">1.0</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Emissão</p><p class="ficha-value">01/02/2026</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Próxima Revisão</p><p class="ficha-value">01/08/2026</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Área</p><p class="ficha-value">Expedição e Estoque</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Sistemas</p><p class="ficha-value">Olist WMS · ERP Compras · WhatsApp</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Elaborado por</p><p class="ficha-value">Live Consultoria</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Aprovado por</p><p class="ficha-value">Diretoria de Operações</p></div>
+    <div class="ficha-cell full-width"><p class="ficha-label">Aplicação</p><p class="ficha-value">Comprador(a) e Supervisor de Estoque de todas as unidades do Grupo Goianita</p></div>
+  </div>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">1</div><h2 class="section-title">Objetivo</h2><i class="fa-solid fa-bullseye section-icon"></i></div>
+    <div class="glass-card"><p>Padronizar o processo de <strong>compras e reposição de estoque</strong> com base em ponto de pedido automático (WMS), cotação digital com mínimo de 3 fornecedores e aprovação por alçada, eliminando compras intuitivas e excesso de estoque.</p></div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">2</div><h2 class="section-title">Responsabilidades</h2><i class="fa-solid fa-users section-icon"></i></div>
+    <div class="glass-card" style="padding:0;overflow:hidden;">
+      <table class="resp-table">
+        <thead><tr><th>Função</th><th>Papel</th><th>Atribuição</th></tr></thead>
+        <tbody>
+          <tr><td class="resp-role">Comprador(a)</td><td><span class="resp-badge resp-executa">Executa</span></td><td>Realizar cotação, selecionar fornecedor e emitir pedido de compra</td></tr>
+          <tr><td class="resp-role">Supervisor de Estoque</td><td><span class="resp-badge resp-aprova">Aprova</span></td><td>Validar necessidade de reposição e aprovar pedidos até R$5.000</td></tr>
+          <tr><td class="resp-role">Gerente / Diretoria</td><td><span class="resp-badge resp-aprova">Aprova</span></td><td>Aprovar pedidos acima de R$5.000</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">3</div><h2 class="section-title">Procedimento — Passo a Passo</h2><i class="fa-solid fa-list-check section-icon"></i></div>
+    <div class="steps-list">
+      <div class="step-item step-exp"><div class="step-num">1</div><div class="step-body"><p class="step-action">Sistema identifica necessidade de reposição</p><p class="step-detail">WMS alerta automaticamente quando produto atinge o <strong>ponto de pedido</strong> (estoque mínimo configurado). Comprador recebe notificação diária com lista de itens para reposição.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> WMS &rsaquo; Compras &rsaquo; Sugestão de pedido</span><div class="step-alert"><i class="fa-solid fa-ban"></i><span>Compras fora da sugestão do sistema (compras intuitivas) precisam de justificativa por escrito e aprovação do gerente.</span></div></div></div>
+      <div class="step-item step-exp"><div class="step-num">2</div><div class="step-body"><p class="step-action">Solicitar cotação a no mínimo 3 fornecedores</p><p class="step-detail">Enviar cotação digital (WhatsApp ou e-mail) com: código do produto, quantidade, prazo de entrega desejado e condição de pagamento. Aguardar resposta por no máximo 24h.</p><div class="step-tip"><i class="fa-solid fa-lightbulb"></i><span>Usar a lista de fornecedores cadastrados no ERP. Fornecedor não cadastrado precisa de aprovação prévia do supervisor antes da cotação.</span></div></div></div>
+      <div class="step-item step-exp"><div class="step-num">3</div><div class="step-body"><p class="step-action">Comparar cotações e selecionar fornecedor</p><p class="step-detail">Registrar as 3 cotações no sistema. O critério de seleção é: menor preço total (produto + frete + prazo). Em caso de empate, preferir fornecedor com melhor histórico de entrega.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> ERP &rsaquo; Compras &rsaquo; Comparativo de cotações</span></div></div>
+      <div class="step-item step-exp"><div class="step-num">4</div><div class="step-body"><p class="step-action">Emitir pedido de compra e solicitar aprovação</p><p class="step-detail">Gerar pedido de compra no ERP com todos os dados. Encaminhar para aprovação conforme alçada: até R$5.000 → Supervisor; acima → Gerência.</p></div></div>
+      <div class="step-item step-exp"><div class="step-num">5</div><div class="step-body"><p class="step-action">Enviar pedido ao fornecedor e acompanhar entrega</p><p class="step-detail">Após aprovação, enviar pedido de compra ao fornecedor com confirmação de recebimento. Registrar previsão de entrega no WMS para controle.</p></div></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">4</div><h2 class="section-title">Pontos de Controle</h2><i class="fa-solid fa-clipboard-check section-icon"></i></div>
+    <div class="checklist">
+      <div class="check-item"><div class="check-box"></div><span>Necessidade de compra baseada na sugestão do WMS?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Mínimo de 3 cotações recebidas antes de selecionar?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Comparativo de cotações registrado no sistema?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Pedido de compra aprovado pela alçada correta?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Previsão de entrega registrada no WMS?</span></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">5</div><h2 class="section-title">Documentos Relacionados</h2></div>
+    <div class="docs-list">
+      <a class="doc-ref" href="../"><i class="fa-solid fa-list"></i> Registro de POPs</a>
+      <a class="doc-ref" href="../pop-exp-001/"><i class="fa-solid fa-file-lines"></i> POP-EXP-001: Recebimento WMS</a>
+      <a class="doc-ref" href="../pop-fin-001/"><i class="fa-solid fa-file-lines"></i> POP-FIN-001: Conciliação Financeira</a>
+    </div>
+  </section>
+
+  <div class="pop-footer">
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Elaborado por</p><p class="sign-name">Live Consultoria</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Revisado por</p><p class="sign-name">Gerência de Operações</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Aprovado por</p><p class="sign-name">Diretoria</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+  </div>
+
+  <section class="pop-section" style="margin-top:40px">
+    <div class="section-header"><div class="section-number"><i class="fa-solid fa-clock-rotate-left" style="font-size:0.7rem"></i></div><h2 class="section-title">Histórico de Revisões</h2></div>
+    <div class="glass-card" style="padding:0;overflow:hidden;">
+      <table class="historico-table"><thead><tr><th>Versão</th><th>Data</th><th>Autor</th><th>Descrição</th></tr></thead>
+      <tbody><tr><td><span class="versao-atual">1.0</span></td><td>01/02/2026</td><td>Live Consultoria</td><td>Emissão inicial — Processos TO-BE Master Book v2026.02</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logos">
+      <img src="../../apresentacao_live/assets/goianita_logo.png" alt="Goianita" onerror="this.style.display='none'">
+      <div class="footer-div"></div>
+      <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live">
+    </div>
+    <p class="footer-text">Documento Normativo Interno · Grupo Goianita · Confidencial</p>
+    <p class="footer-manifesto">Tradição que Pulsa</p>
+  </footer>
+</div>
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target);}}),{threshold:0.08});
+  document.querySelectorAll('.pop-section').forEach((el,i)=>{el.style.transitionDelay=`${i*0.04}s`;obs.observe(el);});
+</script>
+</body></html>

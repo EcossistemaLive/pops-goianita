@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POP-FIN-002 — Remessa Bancária CNAB | Casa Goianita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="bg-texture"></div>
+<div class="pop-statusbar">
+  <span><span class="pop-code">POP-FIN-002</span> &nbsp;·&nbsp; Versão 1.0 &nbsp;·&nbsp; Vigência: 01/02/2026</span>
+  <span class="status-badge status-vigente"><i class="fa-solid fa-circle-check" style="font-size:0.6rem"></i> VIGENTE</span>
+</div>
+<div class="page-wrapper">
+  <header>
+    <div class="header-top">
+      <div class="header-logos">
+        <img src="../../apresentacao_live/assets/goianita_logo.png" alt="Goianita" onerror="this.style.display='none'">
+        <div class="logo-divider"></div>
+        <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live">
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <a href="../" class="header-nav-back"><i class="fa-solid fa-arrow-left"></i> Todos os POPs</a>
+        <div class="area-badge-large area-fin"><i class="fa-solid fa-landmark"></i> Financeiro</div>
+      </div>
+    </div>
+    <p class="pop-number">PROCEDIMENTO OPERACIONAL PADRÃO &nbsp;·&nbsp; POP-FIN-002</p>
+    <h1 class="pop-title">Remessa Bancária em Lote (CNAB)</h1>
+    <p class="pop-subtitle">Pagamento de fornecedores via arquivo CNAB — Eliminando transferências individuais e duplicatas</p>
+  </header>
+
+  <div class="ficha-grid">
+    <div class="ficha-cell"><p class="ficha-label">Código</p><p class="ficha-value">POP-FIN-002</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Versão</p><p class="ficha-value">1.0</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Emissão</p><p class="ficha-value">01/02/2026</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Próxima Revisão</p><p class="ficha-value">01/08/2026</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Área</p><p class="ficha-value">Financeiro</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Sistemas</p><p class="ficha-value">Olist ERP · Internet Banking · Arquivo CNAB 240</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Elaborado por</p><p class="ficha-value">Live Consultoria</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Aprovado por</p><p class="ficha-value">Diretoria Financeira</p></div>
+    <div class="ficha-cell full-width"><p class="ficha-label">Aplicação</p><p class="ficha-value">Equipe Financeira (contas a pagar) de todas as unidades do Grupo Goianita</p></div>
+  </div>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">1</div><h2 class="section-title">Objetivo</h2><i class="fa-solid fa-bullseye section-icon"></i></div>
+    <div class="glass-card"><p>Padronizar o pagamento de fornecedores e obrigações financeiras através de <strong>arquivo CNAB 240 em lote</strong>, eliminando transferências individuais manuais, reduzindo erros de digitação e garantindo rastreabilidade completa de todos os pagamentos.</p></div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">2</div><h2 class="section-title">Responsabilidades</h2><i class="fa-solid fa-users section-icon"></i></div>
+    <div class="glass-card" style="padding:0;overflow:hidden;">
+      <table class="resp-table">
+        <thead><tr><th>Função</th><th>Papel</th><th>Atribuição</th></tr></thead>
+        <tbody>
+          <tr><td class="resp-role">Analista Contas a Pagar</td><td><span class="resp-badge resp-executa">Executa</span></td><td>Selecionar títulos, gerar arquivo CNAB e transmitir ao banco</td></tr>
+          <tr><td class="resp-role">Gerente Financeiro</td><td><span class="resp-badge resp-aprova">Aprova</span></td><td>Revisar e liberar o lote antes da transmissão (duas chaves)</td></tr>
+          <tr><td class="resp-role">Diretor Financeiro</td><td><span class="resp-badge resp-aprova">Aprova</span></td><td>Segunda assinatura digital para lotes acima de R$50.000</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">3</div><h2 class="section-title">Procedimento — Passo a Passo</h2><i class="fa-solid fa-list-check section-icon"></i></div>
+    <div class="steps-list">
+      <div class="step-item step-fin"><div class="step-num">1</div><div class="step-body"><p class="step-action">Selecionar títulos a vencer (D+2)</p><p class="step-detail">Todo dia útil, acessar o módulo Contas a Pagar e filtrar títulos com vencimento em D+2. Isso garante transmissão hoje para pagamento na data correta.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> Olist &rsaquo; Financeiro &rsaquo; Contas a Pagar &rsaquo; Filtrar por vencimento</span></div></div>
+      <div class="step-item step-fin"><div class="step-num">2</div><div class="step-body"><p class="step-action">Conferir dados dos fornecedores</p><p class="step-detail">Para cada título selecionado: verificar CNPJ, banco, agência e conta corrente do fornecedor. Dados incorretos causam devolução e multa por atraso.</p><div class="step-alert"><i class="fa-solid fa-ban"></i><span>NUNCA alterar dados bancários de fornecedor sem validação via e-mail oficial + ligação de confirmação. Golpes de troca de conta são frequentes.</span></div></div></div>
+      <div class="step-item step-fin"><div class="step-num">3</div><div class="step-body"><p class="step-action">Gerar arquivo CNAB 240</p><p class="step-detail">Com os títulos conferidos, gerar o arquivo CNAB 240 no Olist. O sistema monta automaticamente o layout exigido pelo banco. Salvar o arquivo localmente com timestamp.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> Olist &rsaquo; Financeiro &rsaquo; Remessa &rsaquo; Gerar CNAB 240</span></div></div>
+      <div class="step-item step-fin"><div class="step-num">4</div><div class="step-body"><p class="step-action">Aprovação em duas chaves e transmissão</p><p class="step-detail">Enviar arquivo para aprovação do Gerente Financeiro no sistema. Após aprovação, acessar Internet Banking e transmitir o arquivo. Para lotes &gt; R$50.000: aguardar segunda assinatura do Diretor.</p></div></div>
+      <div class="step-item step-fin"><div class="step-num">5</div><div class="step-body"><p class="step-action">Importar retorno e conciliar pagamentos</p><p class="step-detail">No dia seguinte ao pagamento, baixar o arquivo de retorno do banco e importar no Olist. O sistema baixa automaticamente os títulos pagos e registra o comprovante.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> Olist &rsaquo; Financeiro &rsaquo; Retorno CNAB &rsaquo; Importar arquivo</span></div></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">4</div><h2 class="section-title">Pontos de Controle</h2><i class="fa-solid fa-clipboard-check section-icon"></i></div>
+    <div class="checklist">
+      <div class="check-item"><div class="check-box"></div><span>Títulos filtrados com antecedência de D+2?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Dados bancários de fornecedores novos validados por telefone?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Arquivo CNAB gerado e salvo com timestamp?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Aprovação em duas chaves concluída antes da transmissão?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Retorno importado e títulos baixados automaticamente?</span></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">5</div><h2 class="section-title">Documentos Relacionados</h2></div>
+    <div class="docs-list">
+      <a class="doc-ref" href="../"><i class="fa-solid fa-list"></i> Registro de POPs</a>
+      <a class="doc-ref" href="../pop-fin-001/"><i class="fa-solid fa-file-lines"></i> POP-FIN-001: Conciliação de Cartões</a>
+      <a class="doc-ref" href="../pop-loj-001/"><i class="fa-solid fa-file-lines"></i> POP-LOJ-001: BI e Dashboards</a>
+    </div>
+  </section>
+
+  <div class="pop-footer">
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Elaborado por</p><p class="sign-name">Live Consultoria</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Revisado por</p><p class="sign-name">Gerência Financeira</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Aprovado por</p><p class="sign-name">Diretoria</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+  </div>
+
+  <section class="pop-section" style="margin-top:40px">
+    <div class="section-header"><div class="section-number"><i class="fa-solid fa-clock-rotate-left" style="font-size:0.7rem"></i></div><h2 class="section-title">Histórico de Revisões</h2></div>
+    <div class="glass-card" style="padding:0;overflow:hidden;">
+      <table class="historico-table"><thead><tr><th>Versão</th><th>Data</th><th>Autor</th><th>Descrição</th></tr></thead>
+      <tbody><tr><td><span class="versao-atual">1.0</span></td><td>01/02/2026</td><td>Live Consultoria</td><td>Emissão inicial — Processos TO-BE Master Book v2026.02</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logos">
+      <img src="../../apresentacao_live/assets/goianita_logo.png" alt="Goianita" onerror="this.style.display='none'">
+      <div class="footer-div"></div>
+      <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live">
+    </div>
+    <p class="footer-text">Documento Normativo Interno · Grupo Goianita · Confidencial</p>
+    <p class="footer-manifesto">Tradição que Pulsa</p>
+  </footer>
+</div>
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target);}}),{threshold:0.08});
+  document.querySelectorAll('.pop-section').forEach((el,i)=>{el.style.transitionDelay=`${i*0.04}s`;obs.observe(el);});
+</script>
+</body></html>

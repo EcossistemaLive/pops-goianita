@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POP-EXP-001 — Recebimento e Conferência Cega (WMS) | Casa Goianita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="bg-texture"></div>
+<div class="pop-statusbar">
+  <span><span class="pop-code">POP-EXP-001</span> &nbsp;·&nbsp; Versão 1.0 &nbsp;·&nbsp; Vigência: 01/02/2026</span>
+  <span class="status-badge status-vigente"><i class="fa-solid fa-circle-check" style="font-size:0.6rem"></i> VIGENTE</span>
+</div>
+<div class="page-wrapper">
+  <header>
+    <div class="header-top">
+      <div class="header-logos">
+        <img src="../../apresentacao_live/assets/goianita_logo.png" alt="Goianita" onerror="this.style.display='none'">
+        <div class="logo-divider"></div>
+        <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live">
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <a href="../" class="header-nav-back"><i class="fa-solid fa-arrow-left"></i> Todos os POPs</a>
+        <div class="area-badge-large area-exp"><i class="fa-solid fa-boxes-stacked"></i> Expedição e Estoque</div>
+      </div>
+    </div>
+    <p class="pop-number">PROCEDIMENTO OPERACIONAL PADRÃO &nbsp;·&nbsp; POP-EXP-001</p>
+    <h1 class="pop-title">Recebimento e Conferência Cega (WMS)</h1>
+    <p class="pop-subtitle">Entrada de mercadoria com conferência sem acesso à nota fiscal — Eliminação de fraudes no recebimento</p>
+  </header>
+
+  <div class="ficha-grid">
+    <div class="ficha-cell"><p class="ficha-label">Código</p><p class="ficha-value">POP-EXP-001</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Versão</p><p class="ficha-value">1.0</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Emissão</p><p class="ficha-value">01/02/2026</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Próxima Revisão</p><p class="ficha-value">01/08/2026</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Área</p><p class="ficha-value">Expedição e Estoque</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Sistemas</p><p class="ficha-value">Olist WMS · Leitor de código de barras</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Elaborado por</p><p class="ficha-value">Live Consultoria</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Aprovado por</p><p class="ficha-value">Diretoria de Operações</p></div>
+    <div class="ficha-cell full-width"><p class="ficha-label">Aplicação</p><p class="ficha-value">Equipe de Recebimento / Almoxarifado de todas as unidades do Grupo Goianita</p></div>
+  </div>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">1</div><h2 class="section-title">Objetivo</h2><i class="fa-solid fa-bullseye section-icon"></i></div>
+    <div class="glass-card"><p>Padronizar o recebimento de mercadorias com <strong>Conferência Cega</strong> via WMS: o conferente bipa os produtos sem visualizar a nota fiscal, impedindo confirmação automática por leitura do documento e garantindo contagem real e independente.</p></div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">2</div><h2 class="section-title">Responsabilidades</h2><i class="fa-solid fa-users section-icon"></i></div>
+    <div class="glass-card" style="padding:0;overflow:hidden;">
+      <table class="resp-table">
+        <thead><tr><th>Função</th><th>Papel</th><th>Atribuição</th></tr></thead>
+        <tbody>
+          <tr><td class="resp-role">Conferente de Recebimento</td><td><span class="resp-badge resp-executa">Executa</span></td><td>Bipar produtos, contar volumes e registrar no WMS sem ver a NF</td></tr>
+          <tr><td class="resp-role">Supervisor de Estoque</td><td><span class="resp-badge resp-aprova">Aprova</span></td><td>Liberar entrada após validação do WMS e autorizar divergências</td></tr>
+          <tr><td class="resp-role">Financeiro</td><td><span class="resp-badge resp-supervisiona">Supervisiona</span></td><td>Conciliar NF com o recebimento registrado no WMS</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">3</div><h2 class="section-title">Materiais e Sistemas</h2><i class="fa-solid fa-toolbox section-icon"></i></div>
+    <div class="glass-card">
+      <span class="sys-tag"><i class="fa-solid fa-desktop"></i> Olist WMS</span>
+      <span class="sys-tag"><i class="fa-solid fa-barcode"></i> Leitor de código de barras</span>
+      <span class="sys-tag"><i class="fa-solid fa-tablet"></i> Tablet ou coletor de dados</span>
+      <span class="sys-tag"><i class="fa-solid fa-file-invoice"></i> NF-e (acesso SOMENTE após conferência)</span>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">4</div><h2 class="section-title">Procedimento — Passo a Passo</h2><i class="fa-solid fa-list-check section-icon"></i></div>
+    <div class="steps-list">
+      <div class="step-item step-exp"><div class="step-num">1</div><div class="step-body"><p class="step-action">Receber o pedido de compra no WMS</p><p class="step-detail">Quando o caminhão chega, acessar o WMS e localizar o pedido de compra correspondente. <strong>NÃO abrir a nota fiscal</strong> — o sistema não exibe as quantidades esperadas.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> WMS &rsaquo; Recebimento &rsaquo; Pedidos pendentes</span><div class="step-alert"><i class="fa-solid fa-ban"></i><span><strong>Conferência Cega:</strong> O conferente NUNCA deve ver a NF antes de concluir a bipagem. Isso elimina o vício de confirmar "no olho" sem contar fisicamente.</span></div></div></div>
+      <div class="step-item step-exp"><div class="step-num">2</div><div class="step-body"><p class="step-action">Bipar todos os produtos recebidos</p><p class="step-detail">Passar o leitor em cada item individualmente. O sistema registra a contagem. Para produtos sem código de barras legível: digitar manualmente o código SKU no coletor.</p></div></div>
+      <div class="step-item step-exp"><div class="step-num">3</div><div class="step-body"><p class="step-action">Registrar avarias e embalagens danificadas</p><p class="step-detail">Fotografar e registrar no WMS qualquer produto avariado, embalagem aberta ou item com sinais de umidade. <strong>Não dar entrada em produtos avariados</strong> sem aprovação do supervisor.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> WMS &rsaquo; Recebimento &rsaquo; Registrar avaria</span></div></div>
+      <div class="step-item step-exp"><div class="step-num">4</div><div class="step-body"><p class="step-action">Concluir a conferência e comparar com a NF</p><p class="step-detail">Após bipar tudo, o sistema compara automaticamente com o pedido. O WMS exibe divergências: itens a mais, a menos ou sem pedido correspondente.</p><div class="step-tip"><i class="fa-solid fa-lightbulb"></i><span>Divergência de até 1 unidade por linha: Supervisor autoriza entrada. Divergência acima: fornecedor deve ser notificado antes de dar entrada.</span></div></div></div>
+      <div class="step-item step-exp"><div class="step-num">5</div><div class="step-body"><p class="step-action">Dar entrada no estoque e endereçar produtos</p><p class="step-detail">Após aprovação do supervisor, confirmar entrada no WMS. Sistema atualiza estoque em tempo real. Encaminhar produtos para endereços de armazenagem cadastrados.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> WMS &rsaquo; Recebimento &rsaquo; Confirmar entrada &rsaquo; Endereçamento</span></div></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">5</div><h2 class="section-title">Tratamento de Divergências</h2><i class="fa-solid fa-triangle-exclamation section-icon"></i></div>
+    <div class="desvio-grid">
+      <div class="desvio-card leve"><p class="desvio-tipo"><i class="fa-solid fa-circle-info"></i> Falta de até 1 unidade</p><p class="desvio-desc">Diferença dentro da tolerância operacional</p><p class="desvio-acao">→ Supervisor autoriza entrada. Registrar observação no WMS. Comunicar fornecedor via e-mail para crédito na próxima NF.</p></div>
+      <div class="desvio-card moderado"><p class="desvio-tipo"><i class="fa-solid fa-circle-exclamation"></i> Falta acima de 1 unidade</p><p class="desvio-desc">Divergência significativa ou item não constante no pedido</p><p class="desvio-acao">→ Não dar entrada. Acionar comprador. Aguardar regularização da NF ou devolução parcial ao fornecedor.</p></div>
+      <div class="desvio-card critico"><p class="desvio-tipo"><i class="fa-solid fa-circle-xmark"></i> Produto avariado</p><p class="desvio-desc">Item danificado ou com embalagem violada</p><p class="desvio-acao">→ Fotografar, registrar no WMS, apartar fisicamente. Não dar entrada. Emitir carta de não conformidade ao fornecedor.</p></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">6</div><h2 class="section-title">Pontos de Controle</h2><i class="fa-solid fa-clipboard-check section-icon"></i></div>
+    <div class="checklist">
+      <div class="check-item"><div class="check-box"></div><span>NF não foi visualizada antes de concluir a bipagem?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Todos os itens bipados individualmente (sem contagem visual)?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Avarias fotografadas e registradas no WMS?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Divergências comunicadas ao fornecedor?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Entrada aprovada pelo supervisor antes de confirmar?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Estoque atualizado em tempo real após confirmação?</span></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">7</div><h2 class="section-title">Documentos Relacionados</h2></div>
+    <div class="docs-list">
+      <a class="doc-ref" href="../"><i class="fa-solid fa-list"></i> Registro de POPs</a>
+      <a class="doc-ref" href="../pop-exp-002/"><i class="fa-solid fa-file-lines"></i> POP-EXP-002: Reposição 5S</a>
+      <a class="doc-ref" href="../pop-exp-003/"><i class="fa-solid fa-file-lines"></i> POP-EXP-003: Compras Digital</a>
+    </div>
+  </section>
+
+  <div class="pop-footer">
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Elaborado por</p><p class="sign-name">Live Consultoria</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Revisado por</p><p class="sign-name">Gerência de Operações</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Aprovado por</p><p class="sign-name">Diretoria</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+  </div>
+
+  <section class="pop-section" style="margin-top:40px">
+    <div class="section-header"><div class="section-number"><i class="fa-solid fa-clock-rotate-left" style="font-size:0.7rem"></i></div><h2 class="section-title">Histórico de Revisões</h2></div>
+    <div class="glass-card" style="padding:0;overflow:hidden;">
+      <table class="historico-table"><thead><tr><th>Versão</th><th>Data</th><th>Autor</th><th>Descrição</th></tr></thead>
+      <tbody><tr><td><span class="versao-atual">1.0</span></td><td>01/02/2026</td><td>Live Consultoria</td><td>Emissão inicial — Processos TO-BE Master Book v2026.02</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logos">
+      <img src="../../apresentacao_live/assets/goianita_logo.png" alt="Goianita" onerror="this.style.display='none'">
+      <div class="footer-div"></div>
+      <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live">
+    </div>
+    <p class="footer-text">Documento Normativo Interno · Grupo Goianita · Confidencial</p>
+    <p class="footer-manifesto">Tradição que Pulsa</p>
+  </footer>
+</div>
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target);}}),{threshold:0.08});
+  document.querySelectorAll('.pop-section').forEach((el,i)=>{el.style.transitionDelay=`${i*0.04}s`;obs.observe(el);});
+</script>
+</body></html>

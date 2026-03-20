@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POP-FIN-001 — Conciliação de Cartões | Casa Goianita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="bg-texture"></div>
+<div class="pop-statusbar">
+  <span><span class="pop-code">POP-FIN-001</span> &nbsp;·&nbsp; Versão 1.0 &nbsp;·&nbsp; Vigência: 01/02/2026</span>
+  <span class="status-badge status-vigente"><i class="fa-solid fa-circle-check" style="font-size:0.6rem"></i> VIGENTE</span>
+</div>
+<div class="page-wrapper">
+  <header>
+    <div class="header-top">
+      <div class="header-logos">
+        <img src="../../apresentacao_live/assets/goianita_logo.png" alt="Goianita" onerror="this.style.display='none'">
+        <div class="logo-divider"></div>
+        <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live">
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <a href="../" class="header-nav-back"><i class="fa-solid fa-arrow-left"></i> Todos os POPs</a>
+        <div class="area-badge-large area-fin"><i class="fa-solid fa-landmark"></i> Financeiro</div>
+      </div>
+    </div>
+    <p class="pop-number">PROCEDIMENTO OPERACIONAL PADRÃO &nbsp;·&nbsp; POP-FIN-001</p>
+    <h1 class="pop-title">Conciliação Inteligente de Cartões</h1>
+    <p class="pop-subtitle">Conferência automática das transações PDV vs. extrato das operadoras — Zero divergência não detectada</p>
+  </header>
+
+  <div class="ficha-grid">
+    <div class="ficha-cell"><p class="ficha-label">Código</p><p class="ficha-value">POP-FIN-001</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Versão</p><p class="ficha-value">1.0</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Emissão</p><p class="ficha-value">01/02/2026</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Próxima Revisão</p><p class="ficha-value">01/08/2026</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Área</p><p class="ficha-value">Financeiro</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Sistemas</p><p class="ficha-value">Olist ERP · Conciliadora · OFX/API Operadoras</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Elaborado por</p><p class="ficha-value">Live Consultoria</p></div>
+    <div class="ficha-cell"><p class="ficha-label">Aprovado por</p><p class="ficha-value">Diretoria Financeira</p></div>
+    <div class="ficha-cell full-width"><p class="ficha-label">Aplicação</p><p class="ficha-value">Equipe Financeira e Contadores de todas as unidades do Grupo Goianita</p></div>
+  </div>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">1</div><h2 class="section-title">Objetivo</h2><i class="fa-solid fa-bullseye section-icon"></i></div>
+    <div class="glass-card"><p>Padronizar a <strong>conciliação diária e mensal de cartões</strong> de crédito e débito, importando automaticamente os extratos das operadoras (Cielo, Rede, Stone) e comparando com as vendas registradas no PDV, identificando divergências, taxas indevidas e cobranças duplicadas.</p></div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">2</div><h2 class="section-title">Responsabilidades</h2><i class="fa-solid fa-users section-icon"></i></div>
+    <div class="glass-card" style="padding:0;overflow:hidden;">
+      <table class="resp-table">
+        <thead><tr><th>Função</th><th>Papel</th><th>Atribuição</th></tr></thead>
+        <tbody>
+          <tr><td class="resp-role">Analista Financeiro</td><td><span class="resp-badge resp-executa">Executa</span></td><td>Importar extratos, rodar conciliação e tratar divergências</td></tr>
+          <tr><td class="resp-role">Gerente Financeiro</td><td><span class="resp-badge resp-supervisiona">Supervisiona</span></td><td>Validar relatório mensal e autorizar contestações às operadoras</td></tr>
+          <tr><td class="resp-role">Contador</td><td><span class="resp-badge resp-supervisiona">Supervisiona</span></td><td>Receber relatório conciliado para fechamento contábil</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">3</div><h2 class="section-title">Materiais e Sistemas</h2><i class="fa-solid fa-toolbox section-icon"></i></div>
+    <div class="glass-card">
+      <span class="sys-tag"><i class="fa-solid fa-desktop"></i> Olist ERP (PDV)</span>
+      <span class="sys-tag"><i class="fa-solid fa-credit-card"></i> Portal Cielo / Rede / Stone</span>
+      <span class="sys-tag"><i class="fa-solid fa-file-import"></i> Arquivo OFX ou API</span>
+      <span class="sys-tag"><i class="fa-solid fa-table"></i> Relatório de conciliação</span>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">4</div><h2 class="section-title">Procedimento — Rotina Diária</h2><i class="fa-solid fa-list-check section-icon"></i></div>
+    <div class="steps-list">
+      <div class="step-item step-fin"><div class="step-num">1</div><div class="step-body"><p class="step-action">Importar extrato das operadoras (D+1)</p><p class="step-detail">Todo dia pela manhã, importar o extrato do dia anterior via OFX ou API direta. Cielo, Rede e Stone devem estar todos importados antes das 10h.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> Olist &rsaquo; Financeiro &rsaquo; Conciliação &rsaquo; Importar OFX</span></div></div>
+      <div class="step-item step-fin"><div class="step-num">2</div><div class="step-body"><p class="step-action">Rodar conciliação automática</p><p class="step-detail">O sistema compara automaticamente: NSU da transação PDV vs. NSU do extrato. Transações conciliadas são marcadas automaticamente. Divergências são destacadas para análise manual.</p></div></div>
+      <div class="step-item step-fin"><div class="step-num">3</div><div class="step-body"><p class="step-action">Analisar e tratar divergências</p><p class="step-detail">Para cada divergência identificada: verificar se é erro de registro, taxa diferente do contratado, estorno pendente ou transação duplicada. Registrar tratativa no sistema.</p><div class="step-alert"><i class="fa-solid fa-ban"></i><span>Divergência não tratada em 3 dias úteis gera notificação automática para o Gerente Financeiro. Não acumular pendências.</span></div></div></div>
+      <div class="step-item step-fin"><div class="step-num">4</div><div class="step-body"><p class="step-action">Verificar taxas cobradas</p><p class="step-detail">Comparar as taxas efetivamente cobradas pelas operadoras com o contrato vigente. Taxas acima do contratado devem ser contestadas via portal da operadora.</p><div class="step-tip"><i class="fa-solid fa-lightbulb"></i><span>Registrar histórico de contestações — operadoras com muitas divergências devem ser avaliadas na próxima renovação de contrato.</span></div></div></div>
+      <div class="step-item step-fin"><div class="step-num">5</div><div class="step-body"><p class="step-action">Gerar relatório mensal de fechamento</p><p class="step-detail">No último dia útil do mês: gerar relatório completo de conciliação (total recebido por bandeira, total de taxas, divergências resolvidas e pendentes). Enviar ao contador.</p><span class="step-path"><i class="fa-solid fa-arrow-right"></i> Olist &rsaquo; Financeiro &rsaquo; Relatórios &rsaquo; Conciliação mensal</span></div></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">5</div><h2 class="section-title">Tipos de Divergência</h2><i class="fa-solid fa-triangle-exclamation section-icon"></i></div>
+    <div class="desvio-grid">
+      <div class="desvio-card leve"><p class="desvio-tipo"><i class="fa-solid fa-clock"></i> Atraso de crédito</p><p class="desvio-desc">Transação no extrato com data diferente do PDV</p><p class="desvio-acao">→ Normal para parcelamento. Verificar se o número de parcelas bate. Marcar como conciliado com observação.</p></div>
+      <div class="desvio-card moderado"><p class="desvio-tipo"><i class="fa-solid fa-circle-exclamation"></i> Taxa divergente</p><p class="desvio-desc">Taxa cobrada diferente do contrato vigente</p><p class="desvio-acao">→ Contestar via portal da operadora em até 5 dias úteis. Registrar contestação no sistema com número de protocolo.</p></div>
+      <div class="desvio-card critico"><p class="desvio-tipo"><i class="fa-solid fa-circle-xmark"></i> Transação não reconhecida</p><p class="desvio-desc">Cobrança no extrato sem correspondência no PDV</p><p class="desvio-acao">→ Bloquear crédito imediatamente. Acionar operadora e setor jurídico. Registrar boletim de ocorrência se confirmada fraude.</p></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">6</div><h2 class="section-title">Pontos de Controle</h2><i class="fa-solid fa-clipboard-check section-icon"></i></div>
+    <div class="checklist">
+      <div class="check-item"><div class="check-box"></div><span>Extratos de todas as operadoras importados até 10h?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Conciliação automática rodada sem erros?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Todas as divergências tratadas em até 3 dias úteis?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Contestações enviadas com número de protocolo registrado?</span></div>
+      <div class="check-item"><div class="check-box"></div><span>Relatório mensal gerado e enviado ao contador?</span></div>
+    </div>
+  </section>
+
+  <section class="pop-section">
+    <div class="section-header"><div class="section-number">7</div><h2 class="section-title">Documentos Relacionados</h2></div>
+    <div class="docs-list">
+      <a class="doc-ref" href="../"><i class="fa-solid fa-list"></i> Registro de POPs</a>
+      <a class="doc-ref" href="../pop-fin-002/"><i class="fa-solid fa-file-lines"></i> POP-FIN-002: Remessa CNAB</a>
+      <a class="doc-ref" href="../pop-loj-001/"><i class="fa-solid fa-file-lines"></i> POP-LOJ-001: BI e Dashboards</a>
+    </div>
+  </section>
+
+  <div class="pop-footer">
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Elaborado por</p><p class="sign-name">Live Consultoria</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Revisado por</p><p class="sign-name">Gerência Financeira</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+    <div class="footer-sign"><div class="sign-line"></div><p class="sign-role">Aprovado por</p><p class="sign-name">Diretoria</p><p class="sign-name" style="font-size:0.73rem">01/02/2026</p></div>
+  </div>
+
+  <section class="pop-section" style="margin-top:40px">
+    <div class="section-header"><div class="section-number"><i class="fa-solid fa-clock-rotate-left" style="font-size:0.7rem"></i></div><h2 class="section-title">Histórico de Revisões</h2></div>
+    <div class="glass-card" style="padding:0;overflow:hidden;">
+      <table class="historico-table"><thead><tr><th>Versão</th><th>Data</th><th>Autor</th><th>Descrição</th></tr></thead>
+      <tbody><tr><td><span class="versao-atual">1.0</span></td><td>01/02/2026</td><td>Live Consultoria</td><td>Emissão inicial — Processos TO-BE Master Book v2026.02</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logos">
+      <img src="../../apresentacao_live/assets/goianita_logo.png" alt="Goianita" onerror="this.style.display='none'">
+      <div class="footer-div"></div>
+      <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live">
+    </div>
+    <p class="footer-text">Documento Normativo Interno · Grupo Goianita · Confidencial</p>
+    <p class="footer-manifesto">Tradição que Pulsa</p>
+  </footer>
+</div>
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target);}}),{threshold:0.08});
+  document.querySelectorAll('.pop-section').forEach((el,i)=>{el.style.transitionDelay=`${i*0.04}s`;obs.observe(el);});
+</script>
+</body></html>

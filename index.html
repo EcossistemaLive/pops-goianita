@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de POPs | Casa Goianita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .registry-header { text-align:center; padding:60px 20px 40px; }
+    .registry-title  { font-family:var(--font-brand); font-size:clamp(1.8rem,5vw,2.8rem); font-weight:700; letter-spacing:0.08em; color:var(--dourado); text-transform:uppercase; margin-bottom:8px; }
+    .registry-sub    { font-family:var(--font-titles); font-size:1rem; color:var(--text-muted); letter-spacing:-0.01em; margin-bottom:20px; }
+    .registry-stats  { display:flex; align-items:center; justify-content:center; gap:20px; flex-wrap:wrap; margin-bottom:0; }
+    .stat-chip       { display:inline-flex; align-items:center; gap:8px; padding:6px 16px; background:var(--glass-bg); backdrop-filter:var(--glass-blur); border:1px solid var(--glass-border); border-radius:2px; font-family:var(--font-titles); font-size:0.8rem; color:var(--text-muted); }
+    .stat-chip strong{ color:var(--dourado); }
+
+    .area-section { margin-bottom:48px; }
+    .area-heading { display:flex; align-items:center; gap:12px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--glass-border); }
+    .area-icon { width:36px; height:36px; border-radius:2px; display:flex; align-items:center; justify-content:center; font-size:1rem; flex-shrink:0; }
+    .area-name { font-family:var(--font-titles); font-size:1rem; font-weight:800; letter-spacing:-0.01em; text-transform:uppercase; }
+    .area-count{ font-size:0.75rem; color:var(--text-muted); font-family:var(--font-titles); }
+
+    .pop-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; }
+    .pop-card { background:var(--glass-bg); backdrop-filter:var(--glass-blur); border:1px solid var(--glass-border); border-radius:2px; padding:20px; text-decoration:none; display:flex; flex-direction:column; gap:10px; position:relative; overflow:hidden; transition:all 0.5s var(--ease-serene); }
+    .pop-card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--card-color); }
+    .pop-card:hover   { transform:translateY(-4px); box-shadow:0 12px 32px var(--card-shadow); border-color:var(--card-color); }
+    .pop-card-code    { font-family:var(--font-titles); font-size:0.7rem; font-weight:700; letter-spacing:0.15em; margin-bottom:2px; }
+    .pop-card-title   { font-family:var(--font-titles); font-size:0.92rem; font-weight:700; color:var(--text-primary); letter-spacing:-0.01em; line-height:1.3; }
+    .pop-card-desc    { font-size:0.78rem; color:var(--text-muted); line-height:1.5; flex:1; }
+    .pop-card-footer  { display:flex; align-items:center; justify-content:space-between; margin-top:4px; }
+    .pop-card-version { font-size:0.7rem; color:var(--text-muted); font-family:var(--font-titles); }
+    .pop-card-arrow   { font-size:0.7rem; }
+
+    /* Cores por área nos cards */
+    .card-ven { --card-color:var(--terra-vermelha); --card-shadow:rgba(139,62,47,0.2); }
+    .card-ven .pop-card-code  { color:#e8a090; }
+    .card-ven .pop-card-arrow { color:#e8a090; }
+    .card-exp { --card-color:var(--verde-musgo); --card-shadow:rgba(75,83,32,0.2); }
+    .card-exp .pop-card-code  { color:#9aab70; }
+    .card-exp .pop-card-arrow { color:#9aab70; }
+    .card-fin { --card-color:var(--azul-steel); --card-shadow:rgba(37,99,168,0.2); }
+    .card-fin .pop-card-code  { color:#90b8e8; }
+    .card-fin .pop-card-arrow { color:#90b8e8; }
+    .card-loj { --card-color:var(--dourado); --card-shadow:rgba(197,147,49,0.2); }
+    .card-loj .pop-card-code  { color:#e8c97a; }
+    .card-loj .pop-card-arrow { color:#e8c97a; }
+
+    .new-pop-card { background:rgba(0,0,0,0.2); border:1px dashed rgba(197,147,49,0.2); border-radius:2px; padding:20px; text-decoration:none; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:var(--text-muted); transition:all 0.5s var(--ease-serene); min-height:130px; }
+    .new-pop-card:hover { border-color:rgba(197,147,49,0.5); color:var(--dourado); }
+    .new-pop-card i { font-size:1.4rem; }
+    .new-pop-card span { font-family:var(--font-titles); font-size:0.8rem; font-weight:600; }
+
+    .master-book-banner { background:var(--glass-bg); backdrop-filter:var(--glass-blur); border:1px solid rgba(197,147,49,0.2); border-radius:2px; padding:20px 24px; margin-bottom:48px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+    .banner-icon { font-size:1.6rem; color:var(--dourado); }
+    .banner-text { flex:1; }
+    .banner-text strong { font-family:var(--font-titles); color:var(--text-primary); display:block; margin-bottom:4px; }
+    .banner-text span { font-size:0.82rem; color:var(--text-muted); }
+    .banner-links { display:flex; gap:8px; flex-wrap:wrap; }
+    .banner-link { display:inline-flex; align-items:center; gap:6px; padding:6px 14px; border:1px solid var(--glass-border); border-radius:2px; font-family:var(--font-titles); font-size:0.75rem; color:var(--areia); text-decoration:none; transition:all 0.4s var(--ease-serene); }
+    .banner-link:hover { border-color:rgba(197,147,49,0.4); color:var(--dourado); }
+  </style>
+</head>
+<body>
+  <div class="bg-texture"></div>
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <div class="registry-header animate-in">
+      <div class="header-logos" style="justify-content:center; margin-bottom:24px;">
+        <img src="../apresentacao_live/assets/goianita_logo.png" alt="Casa Goianita" onerror="this.style.display='none'">
+        <div class="logo-divider"></div>
+        <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live Consultoria">
+      </div>
+      <p style="font-size:0.7rem;letter-spacing:0.2em;color:var(--text-muted);font-family:var(--font-titles);margin-bottom:8px;">◆ REGISTRO NORMATIVO INTERNO ◆</p>
+      <h1 class="registry-title">Casa Goianita</h1>
+      <p class="registry-sub">Procedimentos Operacionais Padrão — Master Book V6.0</p>
+      <div class="registry-stats">
+        <div class="stat-chip"><i class="fa-solid fa-file-lines" style="color:var(--dourado)"></i><strong>10</strong> POPs Vigentes</div>
+        <div class="stat-chip"><i class="fa-solid fa-layer-group" style="color:var(--dourado)"></i><strong>4</strong> Áreas</div>
+        <div class="stat-chip"><i class="fa-solid fa-calendar" style="color:var(--dourado)"></i>Vigência: 01/02/2026</div>
+        <div class="stat-chip"><i class="fa-solid fa-code-branch" style="color:var(--dourado)"></i>Versão 1.0</div>
+      </div>
+    </div>
+
+    <!-- Master Book Banner -->
+    <div class="master-book-banner animate-in">
+      <i class="fa-solid fa-book-open banner-icon"></i>
+      <div class="banner-text">
+        <strong>Todos os POPs seguem o Master Book Goianita v2026.02</strong>
+        <span>Processos TO-BE definidos pela Live Consultoria · Período out/2025 – mar/2026</span>
+      </div>
+      <div class="banner-links">
+        <a class="banner-link" href="../pop-modelo/" target="_blank"><i class="fa-solid fa-copy"></i> Modelo de POP</a>
+        <a class="banner-link" href="README.md" target="_blank"><i class="fa-solid fa-book"></i> Instruções</a>
+        <a class="banner-link" href="https://ecossistemalive.github.io/Dashboard_goianita/" target="_blank"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+      </div>
+    </div>
+
+    <!-- VENDAS E SAC -->
+    <div class="area-section">
+      <div class="area-heading">
+        <div class="area-icon area-ven"><i class="fa-solid fa-store" style="color:#e8a090"></i></div>
+        <div>
+          <p class="area-name" style="color:#e8a090">Vendas e SAC</p>
+          <p class="area-count">4 procedimentos</p>
+        </div>
+      </div>
+      <div class="pop-grid">
+        <a href="pop-ven-001/" class="pop-card card-ven">
+          <p class="pop-card-code">POP-VEN-001</p>
+          <p class="pop-card-title">CRM Obrigatório e Consultoria de Vendas</p>
+          <p class="pop-card-desc">Atendimento personalizado, cadastro individual, prateleira infinita e retaguarda de embalagem.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+        <a href="pop-ven-002/" class="pop-card card-ven">
+          <p class="pop-card-code">POP-VEN-002</p>
+          <p class="pop-card-title">Click & Collect e Política de Hold</p>
+          <p class="pop-card-desc">Retirada premium com sacola de presente, upsell pelo gerente e regras de armazenagem temporária.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+        <a href="pop-ven-003/" class="pop-card card-ven">
+          <p class="pop-card-code">POP-VEN-003</p>
+          <p class="pop-card-title">Trocas, Devoluções e Crédito Digital</p>
+          <p class="pop-card-desc">SAC padronizado: prazos, restrição sanitária, crédito digital atrelado ao CPF, fim do cartão físico.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+        <a href="pop-ven-004/" class="pop-card card-ven">
+          <p class="pop-card-code">POP-VEN-004</p>
+          <p class="pop-card-title">Lista de Casamento Lifestyle</p>
+          <p class="pop-card-desc">Créditos 100%, bônus de meta, marketplace de serviços (taxa 15%) e sincronização online/offline.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- EXPEDIÇÃO E ESTOQUE -->
+    <div class="area-section">
+      <div class="area-heading">
+        <div class="area-icon area-exp"><i class="fa-solid fa-boxes-stacked" style="color:#9aab70"></i></div>
+        <div>
+          <p class="area-name" style="color:#9aab70">Expedição e Estoque</p>
+          <p class="area-count">3 procedimentos</p>
+        </div>
+      </div>
+      <div class="pop-grid">
+        <a href="pop-exp-001/" class="pop-card card-exp">
+          <p class="pop-card-code">POP-EXP-001</p>
+          <p class="pop-card-title">Recebimento e Conferência Cega (WMS)</p>
+          <p class="pop-card-desc">Conferência sem consultar NF, coletor de dados, registro de avarias e disponibilização no mesmo dia.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+        <a href="pop-exp-002/" class="pop-card card-exp">
+          <p class="pop-card-code">POP-EXP-002</p>
+          <p class="pop-card-title">Reposição 5S e Auditoria Diária</p>
+          <p class="pop-card-desc">Inventário rotativo (10%/dia por categoria), reposição, manutenção 5S e "nenhuma mercadoria dorme no chão".</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+        <a href="pop-exp-003/" class="pop-card card-exp">
+          <p class="pop-card-code">POP-EXP-003</p>
+          <p class="pop-card-title">Compras e Cotação Digital</p>
+          <p class="pop-card-desc">Fim dos cadernos físicos: requisição no ERP, cotação com rastreabilidade, PO digital e WMS no recebimento.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- FINANCEIRO -->
+    <div class="area-section">
+      <div class="area-heading">
+        <div class="area-icon area-fin"><i class="fa-solid fa-landmark" style="color:#90b8e8"></i></div>
+        <div>
+          <p class="area-name" style="color:#90b8e8">Financeiro</p>
+          <p class="area-count">2 procedimentos</p>
+        </div>
+      </div>
+      <div class="pop-grid">
+        <a href="pop-fin-001/" class="pop-card card-fin">
+          <p class="pop-card-code">POP-FIN-001</p>
+          <p class="pop-card-title">Conciliação Inteligente de Cartões</p>
+          <p class="pop-card-desc">Automação do extrato bancário, match PDV↔Banco, cálculo de taxas e relatório DRE no D+5.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+        <a href="pop-fin-002/" class="pop-card card-fin">
+          <p class="pop-card-code">POP-FIN-002</p>
+          <p class="pop-card-title">Remessa Bancária em Lote (CNAB)</p>
+          <p class="pop-card-desc">Substituição do Pix-por-Pix manual por lote CNAB diário: de 4h para 30 min de trabalho/dia.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- OPERAÇÃO DE LOJA -->
+    <div class="area-section">
+      <div class="area-heading">
+        <div class="area-icon area-loj"><i class="fa-solid fa-building" style="color:#e8c97a"></i></div>
+        <div>
+          <p class="area-name" style="color:#e8c97a">Operação de Loja</p>
+          <p class="area-count">1 procedimento</p>
+        </div>
+      </div>
+      <div class="pop-grid">
+        <a href="pop-loj-001/" class="pop-card card-loj">
+          <p class="pop-card-code">POP-LOJ-001</p>
+          <p class="pop-card-title">Modernização Analítica — BI Obrigatório</p>
+          <p class="pop-card-desc">Abandono das planilhas sombra, dashboard BI integrado ao ERP e gestão por dados únicos e auditáveis.</p>
+          <div class="pop-card-footer"><span class="pop-card-version">v1.0 · Vigente</span><i class="fa-solid fa-arrow-right pop-card-arrow"></i></div>
+        </a>
+        <a href="../pop-modelo/" class="new-pop-card" target="_blank">
+          <i class="fa-solid fa-plus"></i>
+          <span>Criar Novo POP</span>
+          <span style="font-size:0.72rem;text-align:center;line-height:1.4">Use o modelo e siga o README</span>
+        </a>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-logos">
+        <img src="../apresentacao_live/assets/goianita_logo.png" alt="Casa Goianita" onerror="this.style.display='none'">
+        <div class="footer-div"></div>
+        <img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live Consultoria">
+      </div>
+      <p class="footer-text">Registro de POPs · Grupo Goianita · Confidencial · Live Consultoria © 2026</p>
+      <p class="footer-manifesto">Tradição que Pulsa</p>
+    </footer>
+  </div>
+  <script>
+    const obs = new IntersectionObserver(e=>e.forEach(x=>{ if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target);} }),{threshold:0.08});
+    document.querySelectorAll('.area-section').forEach((el,i)=>{ el.style.opacity='0'; el.style.transform='translateY(24px)'; el.style.transition=`opacity 0.6s ease ${i*0.1}s, transform 0.6s ease ${i*0.1}s`; obs.observe(el); });
+    document.querySelectorAll('.area-section.visible, .area-section').forEach(el=>{ const io=new IntersectionObserver(e=>e.forEach(x=>{ if(x.isIntersecting){x.target.style.opacity='1';x.target.style.transform='translateY(0)';} }),{threshold:0.08}); io.observe(el); });
+  </script>
+</body>
+</html>
